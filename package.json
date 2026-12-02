@@ -1,7 +1,8 @@
 {
   "name": "ecommerce-scraper-mcp",
   "version": "1.0.0",
-  "description": "MCP server for auto-detecting storefront platforms and extracting normalized product catalogs via Apify.",
+  "mcpName": "io.github.jvondev/ecommerce-scraper-mcp",
+  "description": "MCP server for storefront platform detection and normalized product catalog extraction via Apify.",
   "type": "module",
   "main": "cli.js",
   "bin": {

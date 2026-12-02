@@ -1,6 +1,6 @@
 # ecommerce-scraper-mcp
 
-MCP server for auto-detecting storefront platforms and extracting normalized product catalogs via Apify.
+MCP server for storefront platform detection and normalized product catalog extraction via Apify.
 
 - Actor page & pricing: [jvon/ecommerce-universal-scraper](https://apify.com/jvon/ecommerce-universal-scraper)
 - Transport: Apify Standby HTTP with async run fallback

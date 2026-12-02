@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/ecommerce-scraper-mcp",
+  "title": "Universal E-Commerce Product Scraper: Any Online Store",
+  "description": "MCP server for storefront platform detection and normalized product catalog extraction via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/ecommerce-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ecommerce-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--ecommerce-universal-scraper.apify.actor/mcp"
+    }
+  ]
+}
